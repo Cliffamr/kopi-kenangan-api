@@ -1,0 +1,2464 @@
+{
+  "info": {
+    "name": "Kopi Kenangan Unofficial API",
+    "description": "Reverse-engineered from order.kopikenangan.com public JS bundles. Base: https://order.kopikenangan.com. Semua POST JSON. Variables: authorization, guest_token, token, store_code, phone.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "authorization",
+      "value": ""
+    },
+    {
+      "key": "guest_token",
+      "value": ""
+    },
+    {
+      "key": "token",
+      "value": ""
+    },
+    {
+      "key": "store_code",
+      "value": "DPK.APTKROXY"
+    },
+    {
+      "key": "phone",
+      "value": "6281234567890"
+    }
+  ],
+  "item": [
+    {
+      "name": "init",
+      "item": [
+        {
+          "name": "init_brief_cipher",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"phone\": \"{{phone}}\",\n  \"sales_type\": \"{{sales_type}}\",\n  \"cipher\": \"{{cipher}}\"\n}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/init/brief_cipher"
+          }
+        },
+        {
+          "name": "init_brief_short_token",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"short_token\": \"{{short_token}}\"\n}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/init/brief_short_token"
+          }
+        },
+        {
+          "name": "init_brief_param",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"param\": \"{{param}}\"\n}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/init/brief_param"
+          }
+        }
+      ]
+    },
+    {
+      "name": "store",
+      "item": [
+        {
+          "name": "store_get_store",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              },
+              {
+                "key": "authorization",
+                "value": "{{authorization}}"
+              },
+              {
+                "key": "guest_token",
+                "value": "{{guest_token}}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"store_code\": \"{{store_code}}\"\n}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/store/get_store"
+          }
+        },
+        {
+          "name": "store_get_store_detail",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              },
+              {
+                "key": "authorization",
+                "value": "{{authorization}}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"store_code\": \"{{store_code}}\",\n  \"lat\": \"{{lat}}\",\n  \"lng\": \"{{lng}}\"\n}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/store/get_store_detail"
+          }
+        },
+        {
+          "name": "store_query_store",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"page_num\": \"{{page_num}}\",\n  \"page_size\": \"{{page_size}}\",\n  \"keyword\": \"{{keyword}}\",\n  \"store_type\": \"{{store_type}}\"\n}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/store/query_store"
+          }
+        },
+        {
+          "name": "store_get_store_and_distance",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"store_code\": \"{{store_code}}\",\n  \"lat\": \"{{lat}}\",\n  \"lng\": \"{{lng}}\"\n}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/store/get_store_and_distance"
+          }
+        },
+        {
+          "name": "add_favorite_store",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"store_id\": \"{{store_id}}\"\n}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/store/add_favorite_store"
+          }
+        }
+      ]
+    },
+    {
+      "name": "product",
+      "item": [
+        {
+          "name": "query_web_order_product_menu",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"store_code\": \"{{store_code}}\",\n  \"sales_type\": \"{{sales_type}}\"\n}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/product/query_web_order_product_menu"
+          }
+        },
+        {
+          "name": "query_web_order_menu_promotion_product",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"store_code\": \"{{store_code}}\",\n  \"sales_type_code\": \"{{sales_type_code}}\"\n}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/product/query_web_order_menu_promotion_product"
+          }
+        },
+        {
+          "name": "get_web_order_product_options",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"product\": \"{{product}}\"\n}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/product/get_web_order_product_options"
+          }
+        },
+        {
+          "name": "get_web_order_combo_items",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"combo\": \"{{combo}}\"\n}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/product/get_web_order_combo_items"
+          }
+        },
+        {
+          "name": "query_voucher_product",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/product/query_voucher_product"
+          }
+        },
+        {
+          "name": "product_product_info",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              },
+              {
+                "key": "authorization",
+                "value": "{{authorization}}"
+              },
+              {
+                "key": "guest_token",
+                "value": "{{guest_token}}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"store_code\": \"{{store_code}}\",\n  \"language\": \"{{language}}\",\n  \"version\": \"{{version}}\"\n}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/product/product_info"
+          }
+        },
+        {
+          "name": "get_product_by_sales_type",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              },
+              {
+                "key": "authorization",
+                "value": "{{authorization}}"
+              },
+              {
+                "key": "guest_token",
+                "value": "{{guest_token}}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"store_code\": \"{{store_code}}\",\n  \"sales_type\": \"{{sales_type}}\",\n  \"language\": \"{{language}}\",\n  \"version\": \"{{version}}\"\n}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/product/get_product_by_sales_type"
+          }
+        },
+        {
+          "name": "product_pd_campaign",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              },
+              {
+                "key": "authorization",
+                "value": "{{authorization}}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/product/pd_campaign"
+          }
+        },
+        {
+          "name": "product_pd_menu",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              },
+              {
+                "key": "authorization",
+                "value": "{{authorization}}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"campaign_id\": \"{{campaign_id}}\"\n}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/product/pd_menu"
+          }
+        },
+        {
+          "name": "product_digital_menu",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              },
+              {
+                "key": "authorization",
+                "value": "{{authorization}}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/product/digital_product_menu"
+          }
+        }
+      ]
+    },
+    {
+      "name": "order",
+      "item": [
+        {
+          "name": "order_query_ongoing",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              },
+              {
+                "key": "authorization",
+                "value": "{{authorization}}"
+              },
+              {
+                "key": "guest_token",
+                "value": "{{guest_token}}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/order/query_ongoing"
+          }
+        },
+        {
+          "name": "order_create",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              },
+              {
+                "key": "authorization",
+                "value": "{{authorization}}"
+              },
+              {
+                "key": "guest_token",
+                "value": "{{guest_token}}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"order_pay_methods\": \"{{order_pay_methods}}\",\n  \"customer_name\": \"{{customer_name}}\",\n  \"customer_phone\": \"{{customer_phone}}\",\n  \"customer_email\": \"{{customer_email}}\",\n  \"order_items\": [],\n  \"transaction_cashier\": \"{{transaction_cashier}}\",\n  \"guest_pay_account\": \"{{guest_pay_account}}\",\n  \"guest_token\": \"{{guest_token}}\",\n  \"channel_code\": \"{{channel_code}}\",\n  \"notes\": \"{{notes}}\",\n  \"device_id\": \"{{device_id}}\",\n  \"time_zone\": \"{{time_zone}}\",\n  \"language\": \"{{language}}\",\n  \"latitude\": \"{{latitude}}\",\n  \"longitude\": \"{{longitude}}\",\n  \"marketplace_id\": \"{{marketplace_id}}\",\n  \"sales_type_code\": \"{{sales_type_code}}\",\n  \"store_id\": \"{{store_id}}\",\n  \"voucher_id\": \"{{voucher_id}}\",\n  \"need_packaging\": \"{{need_packaging}}\",\n  \"table_code\": \"{{table_code}}\",\n  \"drive_in_ext\": \"{{drive_in_ext}}\"\n}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/order/create"
+          }
+        },
+        {
+          "name": "order_query_one",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              },
+              {
+                "key": "authorization",
+                "value": "{{authorization}}"
+              },
+              {
+                "key": "guest_token",
+                "value": "{{guest_token}}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"guest_token\": \"{{guest_token}}\",\n  \"language\": \"{{language}}\",\n  \"transaction_receipt_number\": \"{{transaction_receipt_number}}\"\n}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/order/query_one"
+          }
+        },
+        {
+          "name": "order_notify_payment_status",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              },
+              {
+                "key": "authorization",
+                "value": "{{authorization}}"
+              },
+              {
+                "key": "guest_token",
+                "value": "{{guest_token}}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"guest_token\": \"{{guest_token}}\",\n  \"store_code\": \"{{store_code}}\",\n  \"transaction_receipt_number\": \"{{transaction_receipt_number}}\",\n  \"transaction_type_code\": \"{{transaction_type_code}}\"\n}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/order/notify_payment_status"
+          }
+        },
+        {
+          "name": "order_query_status",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              },
+              {
+                "key": "authorization",
+                "value": "{{authorization}}"
+              },
+              {
+                "key": "guest_token",
+                "value": "{{guest_token}}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"guest_token\": \"{{guest_token}}\",\n  \"language\": \"{{language}}\",\n  \"transaction_receipt_number\": \"{{transaction_receipt_number}}\"\n}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/order/query_status"
+          }
+        },
+        {
+          "name": "query_virtual_order_status",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              },
+              {
+                "key": "authorization",
+                "value": "{{authorization}}"
+              },
+              {
+                "key": "guest_token",
+                "value": "{{guest_token}}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"guest_token\": \"{{guest_token}}\",\n  \"language\": \"{{language}}\",\n  \"transaction_receipt_number\": \"{{transaction_receipt_number}}\"\n}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/order/query_virtual_order_status"
+          }
+        },
+        {
+          "name": "order_customer_confirm_order",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              },
+              {
+                "key": "authorization",
+                "value": "{{authorization}}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"transaction_receipt_number\": \"{{transaction_receipt_number}}\",\n  \"customer_action\": \"{{customer_action}}\"\n}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/order/customer_confirm_order"
+          }
+        },
+        {
+          "name": "order_query_histories",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              },
+              {
+                "key": "authorization",
+                "value": "{{authorization}}"
+              },
+              {
+                "key": "guest_token",
+                "value": "{{guest_token}}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"guest_token\": \"{{guest_token}}\",\n  \"language\": \"{{language}}\",\n  \"page_num\": \"{{page_num}}\",\n  \"page_size\": \"{{page_size}}\"\n}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/order/query_histories"
+          }
+        },
+        {
+          "name": "validate_virtual_order",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              },
+              {
+                "key": "authorization",
+                "value": "{{authorization}}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"order\": \"{{order}}\"\n}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/order/validate_virtual_order"
+          }
+        },
+        {
+          "name": "create_virtual_order",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              },
+              {
+                "key": "authorization",
+                "value": "{{authorization}}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"order\": \"{{order}}\"\n}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/order/create_virtual_order"
+          }
+        },
+        {
+          "name": "order_cancel_order",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              },
+              {
+                "key": "authorization",
+                "value": "{{authorization}}"
+              },
+              {
+                "key": "guest_token",
+                "value": "{{guest_token}}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"transaction_receipt_number\": \"{{transaction_receipt_number}}\",\n  \"guest_token\": \"{{guest_token}}\"\n}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/order/cancel_order"
+          }
+        },
+        {
+          "name": "cancel_virtual_order",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              },
+              {
+                "key": "authorization",
+                "value": "{{authorization}}"
+              },
+              {
+                "key": "guest_token",
+                "value": "{{guest_token}}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"transaction_receipt_number\": \"{{transaction_receipt_number}}\",\n  \"guest_token\": \"{{guest_token}}\"\n}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/order/cancel_virtual_order"
+          }
+        }
+      ]
+    },
+    {
+      "name": "pay",
+      "item": [
+        {
+          "name": "pay_query_payment",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              },
+              {
+                "key": "authorization",
+                "value": "{{authorization}}"
+              },
+              {
+                "key": "guest_token",
+                "value": "{{guest_token}}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/pay/query_payment"
+          }
+        },
+        {
+          "name": "query_virtual_payment",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              },
+              {
+                "key": "authorization",
+                "value": "{{authorization}}"
+              },
+              {
+                "key": "guest_token",
+                "value": "{{guest_token}}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/pay/query_virtual_payment"
+          }
+        },
+        {
+          "name": "query_fpx_payment",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              },
+              {
+                "key": "authorization",
+                "value": "{{authorization}}"
+              },
+              {
+                "key": "guest_token",
+                "value": "{{guest_token}}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/pay/fpx_bank_list"
+          }
+        },
+        {
+          "name": "pay_query_amount",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              },
+              {
+                "key": "authorization",
+                "value": "{{authorization}}"
+              },
+              {
+                "key": "guest_token",
+                "value": "{{guest_token}}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"transaction_receipt_number\": \"{{transaction_receipt_number}}\",\n  \"guest_token\": \"{{guest_token}}\",\n  \"language\": \"{{language}}\"\n}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/pay/query_amount"
+          }
+        },
+        {
+          "name": "pay_repay_one",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              },
+              {
+                "key": "authorization",
+                "value": "{{authorization}}"
+              },
+              {
+                "key": "guest_token",
+                "value": "{{guest_token}}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"transaction_receipt_number\": \"{{transaction_receipt_number}}\"\n}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/pay/repay_one"
+          }
+        },
+        {
+          "name": "repay_virtual_order",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              },
+              {
+                "key": "authorization",
+                "value": "{{authorization}}"
+              },
+              {
+                "key": "guest_token",
+                "value": "{{guest_token}}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/pay/repay_virtual_order"
+          }
+        }
+      ]
+    },
+    {
+      "name": "cart",
+      "item": [
+        {
+          "name": "cart_cart_price",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              },
+              {
+                "key": "authorization",
+                "value": "{{authorization}}"
+              },
+              {
+                "key": "guest_token",
+                "value": "{{guest_token}}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"order_items\": [],\n  \"store_code\": \"{{store_code}}\",\n  \"sales_type_code\": \"{{sales_type_code}}\",\n  \"store_id\": \"{{store_id}}\",\n  \"channel_code\": \"{{channel_code}}\",\n  \"language\": \"{{language}}\",\n  \"time_zone\": \"{{time_zone}}\",\n  \"voucher_id\": \"{{voucher_id}}\",\n  \"latitude\": \"{{latitude}}\",\n  \"longitude\": \"{{longitude}}\"\n}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/cart/cart_price"
+          }
+        }
+      ]
+    },
+    {
+      "name": "voucher",
+      "item": [
+        {
+          "name": "cart_voucher_list",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/voucher/cart_voucher_list"
+          }
+        },
+        {
+          "name": "get_voucher_detail",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/voucher/voucher_detail"
+          }
+        },
+        {
+          "name": "get_voucher_term_cond",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"voucher_template_id\": \"{{voucher_template_id}}\"\n}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/voucher/voucher_term_cond"
+          }
+        },
+        {
+          "name": "voucher_search",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              },
+              {
+                "key": "authorization",
+                "value": "{{authorization}}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"code\": \"{{code}}\"\n}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/voucher/search"
+          }
+        }
+      ]
+    },
+    {
+      "name": "message",
+      "item": [
+        {
+          "name": "get_web_order_qr_reply_message",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/message/get_web_order_qr_reply_message"
+          }
+        }
+      ]
+    },
+    {
+      "name": "session",
+      "item": [
+        {
+          "name": "session_get",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              },
+              {
+                "key": "guest_token",
+                "value": "{{guest_token}}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"store_code\": \"{{store_code}}\",\n  \"table_number\": \"{{table_number}}\",\n  \"existing_session_id\": \"{{existing_session_id}}\",\n  \"guest_token\": \"{{guest_token}}\"\n}"
+            },
+            "url": "https://order.kopikenangan.com/dine_in/api/session/get"
+          }
+        }
+      ]
+    },
+    {
+      "name": "get_wallet_balance",
+      "item": [
+        {
+          "name": "get_wallet_balance",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/get_wallet_balance"
+          }
+        }
+      ]
+    },
+    {
+      "name": "maintain",
+      "item": [
+        {
+          "name": "is_maintaining",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/maintain/is_maintaining"
+          }
+        }
+      ]
+    },
+    {
+      "name": "credit_card",
+      "item": [
+        {
+          "name": "credit_card_supported_issuers",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              },
+              {
+                "key": "authorization",
+                "value": "{{authorization}}"
+              },
+              {
+                "key": "guest_token",
+                "value": "{{guest_token}}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/credit_card/supported_issuers"
+          }
+        },
+        {
+          "name": "credit_card_add_anonymous",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              },
+              {
+                "key": "authorization",
+                "value": "{{authorization}}"
+              },
+              {
+                "key": "guest_token",
+                "value": "{{guest_token}}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"card data\": \"{{card data}}\"\n}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/credit_card/add_anonymous"
+          }
+        }
+      ]
+    },
+    {
+      "name": "tiktok",
+      "item": [
+        {
+          "name": "product_digital",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"campaign_id\": \"{{campaign_id}}\"\n}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/tiktok/product"
+          }
+        },
+        {
+          "name": "digital_order_vouchers",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              },
+              {
+                "key": "authorization",
+                "value": "{{authorization}}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/tiktok/order_vouchers"
+          }
+        },
+        {
+          "name": "create_tiktok_virtual_order",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              },
+              {
+                "key": "authorization",
+                "value": "{{authorization}}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"order\": \"{{order}}\",\n  \"open_id\": \"{{open_id}}\"\n}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/tiktok/create_virtual_order"
+          }
+        },
+        {
+          "name": "get_prefilled_phone",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/tiktok/get_prefilled_phone"
+          }
+        },
+        {
+          "name": "get_kk_access_token",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"client_code\": \"{{client_code}}\"\n}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/tiktok/get_kk_access_token"
+          }
+        },
+        {
+          "name": "refresh_kk_access_token",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/tiktok/refresh_kk_access_token"
+          }
+        },
+        {
+          "name": "bind_open_id",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"open_id\": \"{{open_id}}\"\n}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/tiktok/bind_open_id"
+          }
+        },
+        {
+          "name": "verify_phone",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"open_id\": \"{{open_id}}\",\n  \"otp\": \"{{otp}}\"\n}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/tiktok/verify_phone"
+          }
+        },
+        {
+          "name": "send_otp",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"open_id\": \"{{open_id}}\",\n  \"phone\": \"{{phone}}\"\n}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/tiktok/send_otp"
+          }
+        }
+      ]
+    },
+    {
+      "name": "create_web_token",
+      "item": [
+        {
+          "name": "create_web_token",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"phone\": \"{{phone}}\",\n  \"customer_name\": \"{{customer_name}}\"\n}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/create_web_token"
+          }
+        }
+      ]
+    },
+    {
+      "name": "create_web_token_tw",
+      "item": [
+        {
+          "name": "create_web_token_tw",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"phone\": \"{{phone}}\"\n}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/create_web_token_tw"
+          }
+        }
+      ]
+    },
+    {
+      "name": "jenius_cashtag",
+      "item": [
+        {
+          "name": "payment_jenius_cashtag",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              },
+              {
+                "key": "authorization",
+                "value": "{{authorization}}"
+              },
+              {
+                "key": "guest_token",
+                "value": "{{guest_token}}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            },
+            "url": "https://order.kopikenangan.com/api/payment/jenius_cashtag"
+          }
+        }
+      ]
+    },
+    {
+      "name": "satu_kenangan",
+      "item": [
+        {
+          "name": "whatsapp_reply_otp",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"device_id\": \"{{device_id}}\",\n  \"device_type\": \"{{device_type}}\",\n  \"otp_type\": \"{{otp_type}}\"\n}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/satu_kenangan/whatsapp_reply_otp"
+          }
+        },
+        {
+          "name": "whatsapp_otp_status",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"serial_num\": \"{{serial_num}}\"\n}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/satu_kenangan/query_whatsapp_reply_otp_status"
+          }
+        },
+        {
+          "name": "get_access_token",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"phone\": \"{{phone}}\"\n}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/satu_kenangan/get_access_token"
+          }
+        },
+        {
+          "name": "get_home_info",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              },
+              {
+                "key": "authorization",
+                "value": "{{authorization}}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/satu_kenangan/home"
+          }
+        },
+        {
+          "name": "scenario_visit",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              },
+              {
+                "key": "authorization",
+                "value": "{{authorization}}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"scenario\": \"{{scenario}}\"\n}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/satu_kenangan/visit"
+          }
+        },
+        {
+          "name": "query_vouchers",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              },
+              {
+                "key": "authorization",
+                "value": "{{authorization}}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/satu_kenangan/vouchers"
+          }
+        },
+        {
+          "name": "search_voucher",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              },
+              {
+                "key": "authorization",
+                "value": "{{authorization}}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"code\": \"{{code}}\"\n}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/satu_kenangan/search_voucher"
+          }
+        },
+        {
+          "name": "query_voucher_detail",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              },
+              {
+                "key": "authorization",
+                "value": "{{authorization}}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"promotion\": \"{{promotion}}\"\n}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/satu_kenangan/promotion_detail"
+          }
+        },
+        {
+          "name": "get_points_history",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              },
+              {
+                "key": "authorization",
+                "value": "{{authorization}}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/satu_kenangan/get_points_history"
+          }
+        },
+        {
+          "name": "get_membership_history",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              },
+              {
+                "key": "authorization",
+                "value": "{{authorization}}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/satu_kenangan/get_membership_history"
+          }
+        },
+        {
+          "name": "get_membership_details",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              },
+              {
+                "key": "authorization",
+                "value": "{{authorization}}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/satu_kenangan/get_membership_details"
+          }
+        },
+        {
+          "name": "query_orders",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              },
+              {
+                "key": "authorization",
+                "value": "{{authorization}}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"page_num\": \"{{page_num}}\",\n  \"page_size\": \"{{page_size}}\"\n}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/satu_kenangan/query_orders"
+          }
+        },
+        {
+          "name": "query_one_order",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "language",
+                "value": "id"
+              },
+              {
+                "key": "time_zone",
+                "value": "7"
+              },
+              {
+                "key": "authorization",
+                "value": "{{authorization}}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"guest_token\": \"{{guest_token}}\",\n  \"language\": \"{{language}}\"\n}"
+            },
+            "url": "https://order.kopikenangan.com/web_order/api/satu_kenangan/query_one_order"
+          }
+        }
+      ]
+    }
+  ]
+}

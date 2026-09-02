@@ -1,0 +1,970 @@
+{
+  "web_order": [
+    {
+      "fn": "init_brief_cipher",
+      "endpoint": "/web_order/api/init/brief_cipher",
+      "params_in": [
+        "phone",
+        "sales_type",
+        "cipher"
+      ],
+      "body_fields": [
+        "phone",
+        "sales_type",
+        "cipher"
+      ],
+      "auth_headers": []
+    },
+    {
+      "fn": "init_brief_short_token",
+      "endpoint": "/web_order/api/init/brief_short_token",
+      "params_in": [
+        "short_token"
+      ],
+      "body_fields": [
+        "short_token"
+      ],
+      "auth_headers": []
+    },
+    {
+      "fn": "init_brief_param",
+      "endpoint": "/web_order/api/init/brief_param",
+      "params_in": [
+        "param"
+      ],
+      "body_fields": [
+        "param"
+      ],
+      "auth_headers": []
+    },
+    {
+      "fn": "store_get_store",
+      "endpoint": "/web_order/api/store/get_store",
+      "params_in": [
+        "token",
+        "cipher"
+      ],
+      "body_fields": [
+        "store_code"
+      ],
+      "auth_headers": [
+        "authorization",
+        "guest_token"
+      ]
+    },
+    {
+      "fn": "query_web_order_product_menu",
+      "endpoint": "/web_order/api/product/query_web_order_product_menu",
+      "params_in": [
+        "store_code",
+        "sales_type_code"
+      ],
+      "body_fields": [
+        "store_code",
+        "sales_type"
+      ],
+      "auth_headers": []
+    },
+    {
+      "fn": "query_web_order_menu_promotion_product",
+      "endpoint": "/web_order/api/product/query_web_order_menu_promotion_product",
+      "params_in": [
+        "store_code",
+        "sales_type_code"
+      ],
+      "body_fields": [
+        "store_code",
+        "sales_type_code"
+      ],
+      "auth_headers": []
+    },
+    {
+      "fn": "get_web_order_product_options",
+      "endpoint": "/web_order/api/product/get_web_order_product_options",
+      "params_in": [
+        "data"
+      ],
+      "body_fields": [
+        "product payload"
+      ],
+      "auth_headers": []
+    },
+    {
+      "fn": "get_web_order_combo_items",
+      "endpoint": "/web_order/api/product/get_web_order_combo_items",
+      "params_in": [
+        "data"
+      ],
+      "body_fields": [
+        "combo payload"
+      ],
+      "auth_headers": []
+    },
+    {
+      "fn": "order_query_ongoing",
+      "endpoint": "/web_order/api/order/query_ongoing",
+      "params_in": [
+        "token",
+        "language"
+      ],
+      "body_fields": [],
+      "auth_headers": [
+        "authorization",
+        "guest_token"
+      ]
+    },
+    {
+      "fn": "pay_query_payment",
+      "endpoint": "/web_order/api/pay/query_payment",
+      "params_in": [
+        "token",
+        "language"
+      ],
+      "body_fields": [],
+      "auth_headers": [
+        "authorization",
+        "guest_token"
+      ]
+    },
+    {
+      "fn": "cart_cart_price",
+      "endpoint": "/web_order/api/cart/cart_price",
+      "params_in": [
+        "token",
+        "body"
+      ],
+      "body_fields": [
+        "order_items[]",
+        "store_code",
+        "sales_type_code",
+        "store_id",
+        "channel_code",
+        "language",
+        "time_zone",
+        "voucher_id?",
+        "latitude?",
+        "longitude?"
+      ],
+      "auth_headers": [
+        "authorization",
+        "guest_token"
+      ]
+    },
+    {
+      "fn": "cart_voucher_list",
+      "endpoint": "/web_order/api/voucher/cart_voucher_list",
+      "params_in": [
+        "data"
+      ],
+      "body_fields": [],
+      "auth_headers": []
+    },
+    {
+      "fn": "get_voucher_detail",
+      "endpoint": "/web_order/api/voucher/voucher_detail",
+      "params_in": [
+        "data"
+      ],
+      "body_fields": [],
+      "auth_headers": []
+    },
+    {
+      "fn": "get_voucher_term_cond",
+      "endpoint": "/web_order/api/voucher/voucher_term_cond",
+      "params_in": [
+        "id"
+      ],
+      "body_fields": [
+        "voucher_template_id"
+      ],
+      "auth_headers": []
+    },
+    {
+      "fn": "query_voucher_product",
+      "endpoint": "/web_order/api/product/query_voucher_product",
+      "params_in": [
+        "data"
+      ],
+      "body_fields": [],
+      "auth_headers": []
+    },
+    {
+      "fn": "product_product_info",
+      "endpoint": "/web_order/api/product/product_info",
+      "params_in": [
+        "token",
+        "store_code",
+        "language",
+        "version"
+      ],
+      "body_fields": [
+        "store_code",
+        "language",
+        "version"
+      ],
+      "auth_headers": [
+        "authorization",
+        "guest_token"
+      ]
+    },
+    {
+      "fn": "get_product_by_sales_type",
+      "endpoint": "/web_order/api/product/get_product_by_sales_type",
+      "params_in": [
+        "token",
+        "store_code",
+        "sales_type_code",
+        "language",
+        "version"
+      ],
+      "body_fields": [
+        "store_code",
+        "sales_type",
+        "language",
+        "version"
+      ],
+      "auth_headers": [
+        "authorization",
+        "guest_token"
+      ]
+    },
+    {
+      "fn": "get_web_order_qr_reply_message",
+      "endpoint": "/web_order/api/message/get_web_order_qr_reply_message",
+      "params_in": [
+        "data"
+      ],
+      "body_fields": [],
+      "auth_headers": []
+    },
+    {
+      "fn": "query_virtual_payment",
+      "endpoint": "/web_order/api/pay/query_virtual_payment",
+      "params_in": [
+        "token",
+        "language"
+      ],
+      "body_fields": [],
+      "auth_headers": [
+        "authorization",
+        "guest_token"
+      ]
+    },
+    {
+      "fn": "query_fpx_payment",
+      "endpoint": "/web_order/api/pay/fpx_bank_list",
+      "params_in": [
+        "token",
+        "language"
+      ],
+      "body_fields": [],
+      "auth_headers": [
+        "authorization",
+        "guest_token"
+      ]
+    },
+    {
+      "fn": "session_get",
+      "endpoint": "/dine_in/api/session/get",
+      "params_in": [
+        "token",
+        "store_code",
+        "table_number",
+        "session"
+      ],
+      "body_fields": [
+        "store_code",
+        "table_number",
+        "existing_session_id?",
+        "guest_token"
+      ],
+      "auth_headers": [
+        "guest_token"
+      ]
+    },
+    {
+      "fn": "get_wallet_balance",
+      "endpoint": "/web_order/api/get_wallet_balance",
+      "params_in": [
+        "body"
+      ],
+      "body_fields": [],
+      "auth_headers": []
+    },
+    {
+      "fn": "order_create",
+      "endpoint": "/web_order/api/order/create",
+      "params_in": [
+        "token",
+        "body"
+      ],
+      "body_fields": [
+        "order_pay_methods[]",
+        "customer_name",
+        "customer_phone",
+        "customer_email",
+        "order_items[]",
+        "transaction_cashier",
+        "guest_pay_account",
+        "guest_token",
+        "channel_code",
+        "notes",
+        "device_id",
+        "time_zone",
+        "language",
+        "latitude",
+        "longitude",
+        "marketplace_id",
+        "sales_type_code",
+        "store_id",
+        "voucher_id?",
+        "need_packaging?",
+        "table_code?",
+        "drive_in_ext?"
+      ],
+      "auth_headers": [
+        "authorization",
+        "guest_token"
+      ]
+    },
+    {
+      "fn": "order_query_one",
+      "endpoint": "/web_order/api/order/query_one",
+      "params_in": [
+        "token",
+        "language",
+        "session",
+        "id"
+      ],
+      "body_fields": [
+        "guest_token",
+        "language",
+        "transaction_receipt_number"
+      ],
+      "auth_headers": [
+        "authorization",
+        "guest_token"
+      ]
+    },
+    {
+      "fn": "order_notify_payment_status",
+      "endpoint": "/web_order/api/order/notify_payment_status",
+      "params_in": [
+        "token",
+        "session",
+        "store_code",
+        "transaction_receipt_number",
+        "transaction_type_code"
+      ],
+      "body_fields": [
+        "guest_token",
+        "store_code",
+        "transaction_receipt_number",
+        "transaction_type_code"
+      ],
+      "auth_headers": [
+        "authorization",
+        "guest_token"
+      ]
+    },
+    {
+      "fn": "order_query_status",
+      "endpoint": "/web_order/api/order/query_status",
+      "params_in": [
+        "token",
+        "language",
+        "session",
+        "id"
+      ],
+      "body_fields": [
+        "guest_token",
+        "language",
+        "transaction_receipt_number"
+      ],
+      "auth_headers": [
+        "authorization",
+        "guest_token"
+      ]
+    },
+    {
+      "fn": "query_virtual_order_status",
+      "endpoint": "/web_order/api/order/query_virtual_order_status",
+      "params_in": [
+        "token",
+        "language",
+        "session",
+        "id"
+      ],
+      "body_fields": [
+        "guest_token",
+        "language",
+        "transaction_receipt_number"
+      ],
+      "auth_headers": [
+        "authorization",
+        "guest_token"
+      ]
+    },
+    {
+      "fn": "order_customer_confirm_order",
+      "endpoint": "/web_order/api/order/customer_confirm_order",
+      "params_in": [
+        "token",
+        "id"
+      ],
+      "body_fields": [
+        "transaction_receipt_number",
+        "customer_action"
+      ],
+      "auth_headers": [
+        "authorization"
+      ]
+    },
+    {
+      "fn": "order_query_histories",
+      "endpoint": "/web_order/api/order/query_histories",
+      "params_in": [
+        "token",
+        "language",
+        "session"
+      ],
+      "body_fields": [
+        "guest_token",
+        "language",
+        "page_num?",
+        "page_size?"
+      ],
+      "auth_headers": [
+        "authorization",
+        "guest_token"
+      ]
+    },
+    {
+      "fn": "store_get_store_detail",
+      "endpoint": "/web_order/api/store/get_store_detail",
+      "params_in": [
+        "token",
+        "store_code",
+        "lat",
+        "lng"
+      ],
+      "body_fields": [
+        "store_code",
+        "lat",
+        "lng"
+      ],
+      "auth_headers": [
+        "authorization"
+      ]
+    },
+    {
+      "fn": "store_query_store",
+      "endpoint": "/web_order/api/store/query_store",
+      "params_in": [
+        "body"
+      ],
+      "body_fields": [
+        "page_num",
+        "page_size",
+        "keyword",
+        "store_type"
+      ],
+      "auth_headers": []
+    },
+    {
+      "fn": "store_get_store_and_distance",
+      "endpoint": "/web_order/api/store/get_store_and_distance",
+      "params_in": [
+        "store_code",
+        "lat",
+        "lng"
+      ],
+      "body_fields": [
+        "store_code",
+        "lat",
+        "lng"
+      ],
+      "auth_headers": []
+    },
+    {
+      "fn": "is_maintaining",
+      "endpoint": "/web_order/api/maintain/is_maintaining",
+      "params_in": [],
+      "body_fields": [],
+      "auth_headers": []
+    },
+    {
+      "fn": "credit_card_supported_issuers",
+      "endpoint": "/web_order/api/credit_card/supported_issuers",
+      "params_in": [
+        "token",
+        "language"
+      ],
+      "body_fields": [],
+      "auth_headers": [
+        "authorization",
+        "guest_token"
+      ]
+    },
+    {
+      "fn": "credit_card_add_anonymous",
+      "endpoint": "/web_order/api/credit_card/add_anonymous",
+      "params_in": [
+        "token",
+        "language",
+        "body"
+      ],
+      "body_fields": [
+        "card data (body)"
+      ],
+      "auth_headers": [
+        "authorization",
+        "guest_token"
+      ]
+    },
+    {
+      "fn": "product_pd_campaign",
+      "endpoint": "/web_order/api/product/pd_campaign",
+      "params_in": [
+        "token",
+        "language",
+        "campaign_id"
+      ],
+      "body_fields": [],
+      "auth_headers": [
+        "authorization"
+      ]
+    },
+    {
+      "fn": "product_pd_menu",
+      "endpoint": "/web_order/api/product/pd_menu",
+      "params_in": [
+        "token",
+        "language",
+        "campaign_id",
+        "store_code",
+        "version"
+      ],
+      "body_fields": [
+        "campaign_id"
+      ],
+      "auth_headers": [
+        "authorization"
+      ]
+    },
+    {
+      "fn": "product_digital_menu",
+      "endpoint": "/web_order/api/product/digital_product_menu",
+      "params_in": [
+        "token",
+        "language",
+        "campaign_id"
+      ],
+      "body_fields": [],
+      "auth_headers": [
+        "authorization"
+      ]
+    },
+    {
+      "fn": "product_digital",
+      "endpoint": "/web_order/api/tiktok/product",
+      "params_in": [
+        "token",
+        "language",
+        "campaign_id",
+        "sku"
+      ],
+      "body_fields": [
+        "campaign_id"
+      ],
+      "auth_headers": []
+    },
+    {
+      "fn": "digital_order_vouchers",
+      "endpoint": "/web_order/api/tiktok/order_vouchers",
+      "params_in": [
+        "token",
+        "language",
+        "data"
+      ],
+      "body_fields": [],
+      "auth_headers": [
+        "authorization"
+      ]
+    },
+    {
+      "fn": "validate_virtual_order",
+      "endpoint": "/web_order/api/order/validate_virtual_order",
+      "params_in": [
+        "token",
+        "language",
+        "body"
+      ],
+      "body_fields": [
+        "order payload"
+      ],
+      "auth_headers": [
+        "authorization"
+      ]
+    },
+    {
+      "fn": "create_virtual_order",
+      "endpoint": "/web_order/api/order/create_virtual_order",
+      "params_in": [
+        "token",
+        "body"
+      ],
+      "body_fields": [
+        "order payload"
+      ],
+      "auth_headers": [
+        "authorization"
+      ]
+    },
+    {
+      "fn": "create_tiktok_virtual_order",
+      "endpoint": "/web_order/api/tiktok/create_virtual_order",
+      "params_in": [
+        "token",
+        "body"
+      ],
+      "body_fields": [
+        "order payload",
+        "open_id"
+      ],
+      "auth_headers": [
+        "authorization"
+      ]
+    },
+    {
+      "fn": "voucher_search",
+      "endpoint": "/web_order/api/voucher/search",
+      "params_in": [
+        "token",
+        "language",
+        "voucherCode"
+      ],
+      "body_fields": [
+        "code"
+      ],
+      "auth_headers": [
+        "authorization"
+      ]
+    },
+    {
+      "fn": "create_web_token",
+      "endpoint": "/web_order/api/create_web_token",
+      "params_in": [
+        "enterPhone",
+        "customerName"
+      ],
+      "body_fields": [
+        "phone",
+        "customer_name?"
+      ],
+      "auth_headers": []
+    },
+    {
+      "fn": "create_web_token_tw",
+      "endpoint": "/web_order/api/create_web_token_tw",
+      "params_in": [
+        "enterPhone"
+      ],
+      "body_fields": [
+        "phone"
+      ],
+      "auth_headers": []
+    },
+    {
+      "fn": "get_prefilled_phone",
+      "endpoint": "/web_order/api/tiktok/get_prefilled_phone",
+      "params_in": [],
+      "body_fields": [],
+      "auth_headers": []
+    },
+    {
+      "fn": "get_kk_access_token",
+      "endpoint": "/web_order/api/tiktok/get_kk_access_token",
+      "params_in": [
+        "clientCode"
+      ],
+      "body_fields": [
+        "client_code"
+      ],
+      "auth_headers": []
+    },
+    {
+      "fn": "refresh_kk_access_token",
+      "endpoint": "/web_order/api/tiktok/refresh_kk_access_token",
+      "params_in": [],
+      "body_fields": [],
+      "auth_headers": []
+    },
+    {
+      "fn": "bind_open_id",
+      "endpoint": "/web_order/api/tiktok/bind_open_id",
+      "params_in": [
+        "body"
+      ],
+      "body_fields": [
+        "open_id"
+      ],
+      "auth_headers": []
+    },
+    {
+      "fn": "verify_phone",
+      "endpoint": "/web_order/api/tiktok/verify_phone",
+      "params_in": [
+        "body"
+      ],
+      "body_fields": [
+        "open_id",
+        "otp payload"
+      ],
+      "auth_headers": []
+    },
+    {
+      "fn": "send_otp",
+      "endpoint": "/web_order/api/tiktok/send_otp",
+      "params_in": [
+        "body"
+      ],
+      "body_fields": [
+        "open_id",
+        "phone payload"
+      ],
+      "auth_headers": []
+    },
+    {
+      "fn": "pay_query_amount",
+      "endpoint": "/web_order/api/pay/query_amount",
+      "params_in": [
+        "token",
+        "language",
+        "session",
+        "id"
+      ],
+      "body_fields": [
+        "transaction_receipt_number",
+        "guest_token",
+        "language"
+      ],
+      "auth_headers": [
+        "authorization",
+        "guest_token"
+      ]
+    },
+    {
+      "fn": "payment_jenius_cashtag",
+      "endpoint": "/api/payment/jenius_cashtag",
+      "params_in": [
+        "token",
+        "language"
+      ],
+      "body_fields": [],
+      "auth_headers": [
+        "authorization",
+        "guest_token"
+      ]
+    },
+    {
+      "fn": "pay_repay_one",
+      "endpoint": "/web_order/api/pay/repay_one",
+      "params_in": [
+        "token",
+        "language",
+        "body"
+      ],
+      "body_fields": [
+        "transaction_receipt_number?"
+      ],
+      "auth_headers": [
+        "authorization",
+        "guest_token"
+      ]
+    },
+    {
+      "fn": "repay_virtual_order",
+      "endpoint": "/web_order/api/pay/repay_virtual_order",
+      "params_in": [
+        "token",
+        "language",
+        "body"
+      ],
+      "body_fields": [],
+      "auth_headers": [
+        "authorization",
+        "guest_token"
+      ]
+    },
+    {
+      "fn": "order_cancel_order",
+      "endpoint": "/web_order/api/order/cancel_order",
+      "params_in": [
+        "token",
+        "language",
+        "session",
+        "transaction_receipt_number"
+      ],
+      "body_fields": [
+        "transaction_receipt_number",
+        "guest_token"
+      ],
+      "auth_headers": [
+        "authorization",
+        "guest_token"
+      ]
+    },
+    {
+      "fn": "cancel_virtual_order",
+      "endpoint": "/web_order/api/order/cancel_virtual_order",
+      "params_in": [
+        "token",
+        "language",
+        "session",
+        "transaction_receipt_number"
+      ],
+      "body_fields": [
+        "transaction_receipt_number",
+        "guest_token"
+      ],
+      "auth_headers": [
+        "authorization",
+        "guest_token"
+      ]
+    },
+    {
+      "fn": "add_favorite_store",
+      "endpoint": "/web_order/api/store/add_favorite_store",
+      "params_in": [
+        "storeId"
+      ],
+      "body_fields": [
+        "store_id"
+      ],
+      "auth_headers": []
+    }
+  ],
+  "satu_kenangan": [
+    {
+      "fn": "whatsapp_reply_otp",
+      "endpoint": "/web_order/api/satu_kenangan/whatsapp_reply_otp",
+      "body_fields": [
+        "device_id",
+        "device_type",
+        "otp_type"
+      ],
+      "auth": [
+        "authorization (guest, optional)"
+      ]
+    },
+    {
+      "fn": "whatsapp_otp_status",
+      "endpoint": "/web_order/api/satu_kenangan/query_whatsapp_reply_otp_status",
+      "body_fields": [
+        "serial_num"
+      ],
+      "auth": []
+    },
+    {
+      "fn": "get_access_token",
+      "endpoint": "/web_order/api/satu_kenangan/get_access_token",
+      "body_fields": [
+        "phone"
+      ],
+      "auth": []
+    },
+    {
+      "fn": "get_home_info",
+      "endpoint": "/web_order/api/satu_kenangan/home",
+      "body_fields": [],
+      "auth": [
+        "authorization"
+      ]
+    },
+    {
+      "fn": "scenario_visit",
+      "endpoint": "/web_order/api/satu_kenangan/visit",
+      "body_fields": [
+        "scenario"
+      ],
+      "auth": [
+        "authorization"
+      ]
+    },
+    {
+      "fn": "query_vouchers",
+      "endpoint": "/web_order/api/satu_kenangan/vouchers",
+      "body_fields": [],
+      "auth": [
+        "authorization"
+      ]
+    },
+    {
+      "fn": "search_voucher",
+      "endpoint": "/web_order/api/satu_kenangan/search_voucher",
+      "body_fields": [
+        "code"
+      ],
+      "auth": [
+        "authorization"
+      ]
+    },
+    {
+      "fn": "query_voucher_detail",
+      "endpoint": "/web_order/api/satu_kenangan/promotion_detail",
+      "body_fields": [
+        "promotion payload"
+      ],
+      "auth": [
+        "authorization"
+      ]
+    },
+    {
+      "fn": "get_points_history",
+      "endpoint": "/web_order/api/satu_kenangan/get_points_history",
+      "body_fields": [],
+      "auth": [
+        "authorization"
+      ]
+    },
+    {
+      "fn": "get_membership_history",
+      "endpoint": "/web_order/api/satu_kenangan/get_membership_history",
+      "body_fields": [],
+      "auth": [
+        "authorization"
+      ]
+    },
+    {
+      "fn": "get_membership_details",
+      "endpoint": "/web_order/api/satu_kenangan/get_membership_details",
+      "body_fields": [],
+      "auth": [
+        "authorization"
+      ]
+    },
+    {
+      "fn": "query_orders",
+      "endpoint": "/web_order/api/satu_kenangan/query_orders",
+      "body_fields": [
+        "page_num",
+        "page_size"
+      ],
+      "auth": [
+        "authorization"
+      ]
+    },
+    {
+      "fn": "query_one_order",
+      "endpoint": "/web_order/api/satu_kenangan/query_one_order",
+      "body_fields": [
+        "guest_token",
+        "language"
+      ],
+      "auth": [
+        "authorization"
+      ]
+    }
+  ]
+}
